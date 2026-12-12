@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "code": 1379,
+      "name": "0.1.379",
+      "date": "2026-12-13",
+      "notes": [
+        "New History tab on linked colleges: Freshsales deals, notes, calls, meetings, emails and contacts, read-only. Tap a deal or any item to see it in full."
+      ]
+    },
+    {
       "code": 1366,
       "name": "0.1.366",
       "date": "2026-11-24",
