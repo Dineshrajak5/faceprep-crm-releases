@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "code": 1382,
+      "name": "0.1.382",
+      "date": "2026-12-13",
+      "notes": [
+        "Deals now hold documents: add the Work Order and any files with Files, Camera or Paste when creating or editing a deal, and open them from the deal screen. Same files as the web.",
+        "History emails now read as conversations, with clickable links."
+      ]
+    },
+    {
       "code": 1380,
       "name": "0.1.380",
       "date": "2026-12-13",
