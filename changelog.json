@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "code": 1380,
+      "name": "0.1.380",
+      "date": "2026-12-13",
+      "notes": [
+        "History tab now shows Freshsales files: grouped by deal, with search and filters. Tap a file to open or download it."
+      ]
+    },
+    {
       "code": 1379,
       "name": "0.1.379",
       "date": "2026-12-13",
