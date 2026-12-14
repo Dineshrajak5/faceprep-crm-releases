@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "code": 1383,
+      "name": "0.1.383",
+      "date": "2026-12-14",
+      "notes": [
+        "Faster refreshes that use far less data: after the first load, the app downloads only what changed."
+      ]
+    },
+    {
       "code": 1382,
       "name": "0.1.382",
       "date": "2026-12-13",
