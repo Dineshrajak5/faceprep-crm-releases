@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "code": 1385,
+      "name": "0.1.385",
+      "date": "2026-12-25",
+      "notes": [
+        "Closing a deal now asks if you want to raise the OIF. Pick each training date on a calendar, and send any missing dates later.",
+        "OIFs open from the deal and from Approvals. Approvers can approve or send back from the OIF itself.",
+        "A closed deal can only move forward.",
+        "Call transcripts: one failed call no longer holds up the rest, and calls from the last 3 days are caught up."
+      ]
+    },
+    {
       "code": 1384,
       "name": "0.1.384",
       "date": "2026-12-24",
@@ -47,7 +58,7 @@
       "name": "0.1.366",
       "date": "2026-11-24",
       "notes": [
-        "Makes the app fast again after 0.1.365 \u2014 no more lag or hanging on large accounts. Your full call history and summaries are unchanged."
+        "Makes the app fast again after 0.1.365 — no more lag or hanging on large accounts. Your full call history and summaries are unchanged."
       ]
     },
     {
@@ -79,7 +90,7 @@
       "name": "0.1.360",
       "date": "2026-11-17",
       "notes": [
-        "Fixes accounts (and contacts, deals, plans) that were missing or showing empty on phones \u2014 the app was only loading the first 1000 records. It now loads every record, so all your territory's colleges appear again."
+        "Fixes accounts (and contacts, deals, plans) that were missing or showing empty on phones — the app was only loading the first 1000 records. It now loads every record, so all your territory's colleges appear again."
       ]
     },
     {
@@ -87,7 +98,7 @@
       "name": "0.1.359",
       "date": "2026-11-14",
       "notes": [
-        "Reps now see only their own territory's accounts when planning a visit, adding a contact, or tagging a call \u2014 the account pickers no longer list every college. Admins and managers are unchanged."
+        "Reps now see only their own territory's accounts when planning a visit, adding a contact, or tagging a call — the account pickers no longer list every college. Admins and managers are unchanged."
       ]
     },
     {
@@ -112,7 +123,7 @@
       "date": "11 Nov 2026",
       "notes": [
         "Ask SEA now keeps your chat history: your past conversations are saved and you can reopen any of them.",
-        "New: New conversation and History buttons in the top bar \u2014 start fresh or jump back into an earlier chat.",
+        "New: New conversation and History buttons in the top bar — start fresh or jump back into an earlier chat.",
         "Each saved conversation reopens with its team snapshot cards intact."
       ]
     },
@@ -122,7 +133,7 @@
       "date": "10 Nov 2026",
       "notes": [
         "Ask SEA now reads clearly: a team snapshot card with attendance, inside sales (calls) and field sales (visits and meetings) kept separate, plus who needs attention.",
-        "Field sales is measured by in-person visits and meetings, not calls \u2014 field reps are no longer shown as idle just because they didn't dial.",
+        "Field sales is measured by in-person visits and meetings, not calls — field reps are no longer shown as idle just because they didn't dial.",
         "Answers are formatted (headings and bullets) instead of one long line."
       ]
     },
@@ -131,7 +142,7 @@
       "name": "0.1.353",
       "date": "10 Nov 2026",
       "notes": [
-        "New: Ask SEA about the team \u2014 a chat that answers from your live CRM data: who's in today, each rep's day, calls, overdue follow-ups and the pipeline.",
+        "New: Ask SEA about the team — a chat that answers from your live CRM data: who's in today, each rep's day, calls, overdue follow-ups and the pipeline.",
         "Open it from SEA, then \"Ask SEA about the team\". Rolling out to leadership first."
       ]
     },
@@ -140,7 +151,7 @@
       "name": "0.1.352",
       "date": "10 Nov 2026",
       "notes": [
-        "No-answer WhatsApp: the message is now written for you from the deal and stage \u2014 who you are, why you called, and when to call back \u2014 instead of 14 presets.",
+        "No-answer WhatsApp: the message is now written for you from the deal and stage — who you are, why you called, and when to call back — instead of 14 presets.",
         "Purpose, tone and callback-window chips regenerate it; tap the bubble to edit.",
         "New: Remind me to call back creates a callback task from the same sheet (+2h, next morning, or a time you pick).",
         "Missed incoming calls get a proper 'sorry I missed your call' reply; a second attempt the same day sends a short nudge without re-introducing yourself.",
