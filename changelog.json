@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "code": 1386,
+      "name": "0.1.386",
+      "date": "2026-12-25",
+      "notes": [
+        "Proposals are now built on the phone: training and TinkerLLM, year of passout, your own phase names, price and payments.",
+        "Preview the document, rewrite any text, change spacing and page breaks, then share it as PDF or Word.",
+        "Send from your own Gmail with your manager in Cc. The email and the college's replies show on the proposal, the deal and the account.",
+        "Show the college the overall total, or only the price per student."
+      ]
+    },
+    {
       "code": 1385,
       "name": "0.1.385",
       "date": "2026-12-25",
